@@ -13,5 +13,10 @@ namespace QTools
         {
             QToolsMenu.Initialize();
         }
+
+        public override void OnUpdate()
+        {
+            QToolsMenu.UpdateAmmo();
+        }
     }
 }
