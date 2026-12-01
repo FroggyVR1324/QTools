@@ -8,5 +8,10 @@ namespace QTools
         {
             LoggerInstance.Msg("QTools loaded!");
         }
+
+        public override void OnLateInitializeMelon()
+        {
+            QToolsMenu.Initialize();
+        }
     }
 }
